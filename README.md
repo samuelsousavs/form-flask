@@ -1,5 +1,12 @@
 # Cadastro de Clientes com Flask
 
+![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask Web](https://img.shields.io/badge/Flask-Web-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Jinja Templates](https://img.shields.io/badge/Jinja-Templates-B41717?style=for-the-badge&logo=jinja&logoColor=white)
+![HTML 5](https://img.shields.io/badge/HTML-5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS Estilos](https://img.shields.io/badge/CSS-Estilos-663399?style=for-the-badge&logo=css&logoColor=white)
+![JSON Dados](https://img.shields.io/badge/JSON-Dados-555555?style=for-the-badge&logo=json&logoColor=white)
+
 Formulário web simples feito com Flask onde o usuário informa nome, telefone e e-mail. Os dados enviados são validados e armazenados em um arquivo JSON local.
 
 ## Funcionalidades
